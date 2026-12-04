@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700">
+    <rect width="900" height="700" fill="#eadfe3"/>
+    <circle cx="745" cy="115" r="110" fill="#fff" opacity=".30"/>
+    <circle cx="140" cy="585" r="150" fill="#fff" opacity=".22"/>
+    <path d="M390 160 L510 160 L540 260 L500 285 L490 235 L555 545 L345 545 L410 235 L400 285 L360 260 Z" fill="#3f3f46"/>
+    <text x="450" y="630" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#171717">Minimal Dress</text>
+    </svg>
